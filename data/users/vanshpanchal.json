@@ -1,0 +1,21 @@
+{
+  "username": "vanshpanchal",
+  "password_hash": "d369db5935d1795814a587f6e2b5f42a3a0e5f0ae22b187c8657d0e0ae29add5",
+  "email": "vansh.panchal@gmail.com",
+  "full_name": "vansh nieshkumar panchal",
+  "created_at": "2026-07-28 17:59:22.961036",
+  "last_login": "2026-07-28 22:46:12.557470",
+  "profile": {
+    "experience_level": 0,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "target_roles": [
+      "Software Engineer",
+      "Data Scientist"
+    ]
+  },
+  "interviews": []
+}

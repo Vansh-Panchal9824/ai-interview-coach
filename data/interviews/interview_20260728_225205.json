@@ -1,0 +1,57 @@
+{
+  "user_id": "vanshpanchal",
+  "timestamp": "2026-07-28T22:52:05.183612",
+  "job_role": "AI/ML",
+  "experience_level": 3,
+  "answers": [],
+  "summary": {
+    "average_scores": {
+      "technical_accuracy": 6.0,
+      "clarity": 6.0,
+      "communication": 6.0,
+      "completeness": 6.0,
+      "relevance": 6.0,
+      "overall_score": 60.0
+    },
+    "common_strengths": [
+      [
+        "Attempted to answer the question",
+        5
+      ]
+    ],
+    "common_weaknesses": [
+      [
+        "Could provide more detail",
+        5
+      ],
+      [
+        "Structure could be improved",
+        5
+      ]
+    ],
+    "total_questions": 5,
+    "total_questions_answered": 5,
+    "question_types": [
+      "HR",
+      "Technical",
+      "HR",
+      "Technical",
+      "HR"
+    ],
+    "difficulties": [
+      "Easy",
+      "Medium",
+      "Easy",
+      "Medium",
+      "Easy"
+    ],
+    "topics_covered": [
+      "Technical Knowledge",
+      "Problem Solving",
+      "Learning",
+      "Introduction",
+      "Soft Skills"
+    ],
+    "interview_complete": true
+  }
+}
